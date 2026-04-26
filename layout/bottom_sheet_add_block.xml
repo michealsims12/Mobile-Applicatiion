@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_background"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:background="#334155" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Session"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="SESSION TITLE"
+        android:textColor="@color/text_label"
+        android:textSize="12sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.1" />
+
+    <EditText
+        android:id="@+id/et_block_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/input_underline_selector"
+        android:hint="Enter title..."
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="CATEGORY"
+        android:textColor="@color/text_label"
+        android:textSize="12sp"
+        android:textAllCaps="true"
+        android:letterSpacing="0.1" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/cg_categories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip
+            style="@style/Widget.MaterialComponents.Chip.Choice"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Study"
+            android:checked="true"
+            app:chipCornerRadius="18dp"
+            app:chipBackgroundColor="@drawable/chip_background_selector"
+            app:chipStrokeColor="@color/border_primary"
+            app:chipStrokeWidth="1dp"
+            android:textColor="@color/white" />
+
+        <com.google.android.material.chip.Chip
+            style="@style/Widget.MaterialComponents.Chip.Choice"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Work"
+            app:chipCornerRadius="18dp"
+            app:chipBackgroundColor="@drawable/chip_background_selector"
+            app:chipStrokeColor="@color/border_primary"
+            app:chipStrokeWidth="1dp"
+            android:textColor="@color/white" />
+
+        <com.google.android.material.chip.Chip
+            style="@style/Widget.MaterialComponents.Chip.Choice"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Fitness"
+            app:chipCornerRadius="18dp"
+            app:chipBackgroundColor="@drawable/chip_background_selector"
+            app:chipStrokeColor="@color/border_primary"
+            app:chipStrokeWidth="1dp"
+            android:textColor="@color/white" />
+
+        <com.google.android.material.chip.Chip
+            style="@style/Widget.MaterialComponents.Chip.Choice"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Personal"
+            app:chipCornerRadius="18dp"
+            app:chipBackgroundColor="@drawable/chip_background_selector"
+            app:chipStrokeColor="@color/border_primary"
+            app:chipStrokeWidth="1dp"
+            android:textColor="@color/white" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="START TIME"
+                android:textColor="@color/text_label"
+                android:textSize="12sp"
+                android:textAllCaps="true" />
+            <Button
+                android:id="@+id/btn_start_time"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:gravity="start|center_vertical"
+                android:paddingStart="0dp"
+                android:text="08:00 AM"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                app:icon="@drawable/ic_planner"
+                app:iconTint="@color/blue_primary"
+                android:background="@drawable/input_underline_selector"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="16dp"
+            android:layout_height="0dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="END TIME"
+                android:textColor="@color/text_label"
+                android:textSize="12sp"
+                android:textAllCaps="true" />
+            <Button
+                android:id="@+id/btn_end_time"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:gravity="start|center_vertical"
+                android:paddingStart="0dp"
+                android:text="09:00 AM"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                app:icon="@drawable/ic_planner"
+                app:iconTint="@color/blue_primary"
+                android:background="@drawable/input_underline_selector"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="NOTES"
+        android:textColor="@color/text_label"
+        android:textSize="12sp"
+        android:textAllCaps="true" />
+
+    <EditText
+        android:id="@+id/et_block_notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/input_underline_selector"
+        android:gravity="top"
+        android:hint="Add notes here..."
+        android:minLines="3"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btn_save_block"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/gradient_blue_button"
+        android:text="Save Block"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

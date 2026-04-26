@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:orientation="vertical">
+
+    <!-- Level One: Screen Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="24dp"
+        android:paddingTop="56dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="8dp"
+        android:text="Study Planner"
+        android:textColor="@color/text_primary"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tab_layout_planner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/bg_main"
+        app:tabIndicatorColor="@color/blue_primary"
+        app:tabIndicatorFullWidth="false"
+        app:tabIndicatorHeight="3dp"
+        app:tabRippleColor="@color/transparent"
+        app:tabSelectedTextColor="@color/text_primary"
+        app:tabTextColor="@color/text_secondary">
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIMETABLE" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SESSIONS" />
+    </com.google.android.material.tabs.TabLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Timetable Tab Content -->
+        <LinearLayout
+            android:id="@+id/tab_timetable_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <!-- Day Selector Pills -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_days"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    app:selectionRequired="true"
+                    app:singleSelection="true"
+                    app:chipSpacingHorizontal="8dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_mon"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Mon"
+                        android:checked="true"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_tue"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Tue"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_wed"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Wed"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_thu"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Thu"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_fri"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Fri"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_sat"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Sat"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_sun"
+                        style="@style/Widget.MaterialComponents.Chip.Choice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="44dp"
+                        android:text="Sun"
+                        app:chipCornerRadius="22dp"
+                        app:chipBackgroundColor="@color/chip_day_bg"
+                        app:chipStrokeColor="@color/border_primary"
+                        app:chipStrokeWidth="1dp"
+                        android:textColor="@color/chip_day_text"
+                        app:chipIconVisible="false"
+                        app:checkedIconVisible="false"/>
+                </com.google.android.material.chip.ChipGroup>
+            </HorizontalScrollView>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/ll_timeline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="80dp"/>
+            </ScrollView>
+        </LinearLayout>
+
+        <!-- Sessions Tab Content -->
+        <LinearLayout
+            android:id="@+id/tab_sessions_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="QUICK ADD SESSION"
+                        android:textColor="@color/text_label"
+                        android:textSize="12sp"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.1"/>
+
+                    <EditText
+                        android:id="@+id/et_subject"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:hint="Subject/Task Name"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_hint"
+                        android:textSize="16sp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_day"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="16dp"
+                        android:backgroundTint="@color/text_secondary"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center_vertical">
+
+                        <Button
+                            android:id="@+id/btn_time"
+                            style="@style/Widget.MaterialComponents.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Select Time"
+                            android:textAllCaps="false"
+                            android:textColor="@color/blue_primary"
+                            android:textStyle="bold"
+                            app:icon="@drawable/ic_planner"
+                            app:iconTint="@color/blue_primary"/>
+
+                        <TextView
+                            android:id="@+id/tv_selected_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:text="14:00"
+                            android:textColor="@color/text_primary"
+                            android:textSize="15sp"
+                            android:visibility="gone" />
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btn_add_session"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:layout_marginTop="20dp"
+                        android:text="Add to List"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tv_empty_state"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:gravity="center"
+                android:text="No sessions added yet"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_sessions"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="80dp"
+                android:clipToPadding="false" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
